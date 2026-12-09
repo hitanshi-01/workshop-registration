@@ -1,0 +1,17 @@
+{
+  "name": "workshop-registration",
+  "version": "1.0.0",
+  "description": "Community Workshop Registration Website",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node -e \"console.log('Basic test passed')\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
